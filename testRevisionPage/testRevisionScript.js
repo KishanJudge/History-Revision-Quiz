@@ -1,4 +1,4 @@
-var currentPaper = "US";
+var currentPaper = "britain";
 var currentQ;
 var currentSelect;
 var selected;
@@ -193,321 +193,251 @@ function britainButtonPress() {
     currentPaper = "britain";
 }
 
-const usQs = [
+const britishQs = [
     {
-        topic: "US Foreign Policy",
-        question: "What did the 1823 Monroe Doctrine warn European powers against?",
-        options: ["Building new consulates in Latin American capitals", "Raising tariffs on goods shipped to the Americas", "Further colonization or interference in the Western Hemisphere", "Forming trade blocs that excluded the United States"],
-        answer: "Further colonization or interference in the Western Hemisphere",
-        feedback: "The 1823 Monroe Doctrine was a pivotal US foreign policy that warned European powers against further colonization or interference in the Western Hemisphere."
+        topic: "Wilson's Labour Governments 1964-70",
+        question: "Why did Labour win the 1964 general election?",
+        options: ["A major economic recession had devastated living standards under the Conservatives", "Labour was seen as a modern fresh start - Wilson's youthful image, 'white heat of technology' agenda, and Conservative scandals gave Labour a 4-seat majority", "Wilson won a landslide on the strength of his economic programme alone", "The Liberal Party collapsed, with most of its votes going to Labour"],
+        answer: "Labour was seen as a modern fresh start - Wilson's youthful image, 'white heat of technology' agenda, and Conservative scandals gave Labour a 4-seat majority",
+        feedback: "Labour was considered a fresh start - creating the Department of Economic Affairs, National Plan, Department of Technology, and seven new universities. Wilson at 48 was younger and more modern than Home. Conservative scandals had damaged their image. Labour won a 4-seat majority in 1964, growing to 96 seats in 1966."
     },
     {
-        topic: "US Foreign Policy",
-        question: "What did George Washington say about political connections with foreign nations in his 1796 Farewell Address?",
-        options: ["That the US should extend commercial relations while having as little political connection as possible", "That the US should form defensive pacts with any nation sharing its values", "That the US should mirror European alliances to stay competitive", "That the US should limit foreign policy decisions to Congress alone"],
-        answer: "That the US should extend commercial relations while having as little political connection as possible",
-        feedback: "In his 1796 Farewell Address, Washington said the US should have 'as little political connection as possible' with foreign nations - economic connections with all, political with none. This was rooted partly in America's fortunate geography and a desire to protect American Exceptionalism."
+        topic: "Wilson's Labour Governments 1964-70",
+        question: "What was the 1967 devaluation of the pound?",
+        options: ["The pound was devalued by 5% - Wilson handled it calmly and it caused little damage", "The pound was devalued by 10% - Wilson successfully blamed the Conservative legacy", "The pound was devalued by 14% from 2.80 to 2.40 dollars - Callaghan resigned as Chancellor and it was a political catastrophe", "The pound was devalued by 25% - immediately boosting exports"],
+        answer: "The pound was devalued by 14% from 2.80 to 2.40 dollars - Callaghan resigned as Chancellor and it was a political catastrophe",
+        feedback: "In November 1967 the pound was devalued by 14% from 2.80 to 2.40 dollars. Wilson's ill-judged TV broadcast appeared to deny the severity. Callaghan resigned as Chancellor, swapping roles with Roy Jenkins. It was a political catastrophe for the government."
     },
     {
-        topic: "US Foreign Policy",
-        question: "What evidence suggests the US was never truly isolationist from an economic perspective?",
-        options: ["Import tariffs were abolished entirely between 1865 and 1898", "The US navy was already ranked among the top five in the world by 1880", "The US signed formal military pacts with six European powers by 1890", "Coal production rose 800% and the US surpassed Britain in manufacturing by the mid-1880s"],
-        answer: "Coal production rose 800% and the US surpassed Britain in manufacturing by the mid-1880s",
-        feedback: "Between 1865-98, coal production rose 800% and railway track mileage by 567%. By the middle of the 1880s, the US surpassed Britain as the world's leading producer of manufactured goods and steel - yet by the end of the century its navy still ranked only 17th."
+        topic: "Wilson's Labour Governments 1964-70",
+        question: "What was 'In Place of Strife' and why did it fail?",
+        options: ["Barbara Castle's 1969 White Paper proposing strike ballots and fines - opposed by the TUC and Callaghan, Wilson accepted defeat", "A successful trade union reform programme that reduced strikes by 50%", "A redundancy protection act giving workers the right to appeal against unfair dismissal", "A pay agreement between the TUC and government that successfully held wages down"],
+        answer: "Barbara Castle's 1969 White Paper proposing strike ballots and fines - opposed by the TUC and Callaghan, Wilson accepted defeat",
+        feedback: "'In Place of Strife' was Barbara Castle's January 1969 White Paper proposing strike ballots and fines for rule-breaking. It met with extreme protests from the TUC and Labour Party. Home Secretary Callaghan opposed it. Wilson accepted defeat - reforms were needed but Labour could not carry them through."
     },
     {
-        topic: "US Foreign Policy",
-        question: "How did the US respond to France's installation of Maximilian as puppet emperor of Mexico in 1865?",
-        options: ["It offered Mexico immediate statehood within the Union", "It formally recognised Maximilian's government to avoid conflict", "It severed all diplomatic ties with France but took no military action", "It sent General Sheridan with 50,000 troops to the border, forcing a French withdrawal by 1867"],
-        answer: "It sent General Sheridan with 50,000 troops to the border, forcing a French withdrawal by 1867",
-        feedback: "France's installation of Maximilian violated the Monroe Doctrine. General Philip Sheridan was sent with 50,000 troops to the Mexican border in 1866; an ultimatum was issued, France pulled out in 1867, and Maximilian was shot by firing squad - an example of active, non-isolationist US protection of its interests."
+        topic: "Wilson's Labour Governments 1964-70",
+        question: "By how much did working days lost through strikes increase under Wilson 1963-69?",
+        options: ["From 500,000 to 3 million", "From 1.75 million to 7 million", "From 1 million to 2 million", "From 2 million to 5 million"],
+        answer: "From 1.75 million to 7 million",
+        feedback: "Working days lost through strikes increased from 1.75 million in 1963 to 2.9 million in 1965 and 7 million in 1969. This alarming rise, including 'wildcat' strikes led by shop stewards, was a key reason Wilson tried - and failed - to introduce 'In Place of Strife'."
     },
     {
-        topic: "US Foreign Policy",
-        question: "What did the 1868 Burlingame Treaty with China establish?",
-        options: ["A joint US-China naval command in the Pacific", "Free movement of people and goods, stimulating Chinese immigration for railroad work", "A fixed quota limiting Chinese immigration to the US", "A US monopoly over Chinese silk exports"],
-        answer: "Free movement of people and goods, stimulating Chinese immigration for railroad work",
-        feedback: "In 1868, the US signed the Burlingame Treaty with China, allowing free movement of people and goods. This stimulated Chinese immigration for railroad construction and established friendly relations and free trade with China, a year after the US acquired the Midway Islands."
+        topic: "Wilson's Labour Governments 1964-70",
+        question: "What did the 1965 LSE study reveal about poverty?",
+        options: ["That poverty was exclusively concentrated in the elderly and could be solved by raising pensions", "That poverty was overwhelmingly caused by unemployment rather than low wages", "That poverty had been virtually eliminated by the welfare state", "That poverty had risen from 7.8% in 1953-54 to 14.2% in 1960, with over 2 million children in low income households"],
+        answer: "That poverty had risen from 7.8% in 1953-54 to 14.2% in 1960, with over 2 million children in low income households",
+        feedback: "The study showed poverty had risen from 7.8% in 1953-54 to 14.2% in 1960. Over 2 million children were in low income households, and up to 3 million elderly never claimed their entitled benefits. It led to the Child Poverty Action Group being set up in March 1965."
     },
     {
-        topic: "US Foreign Policy",
-        question: "Why was the 1867 Alaska Purchase made, and what was it nicknamed?",
-        options: ["Fear Britain would buy it and invade from Canada - nicknamed Seward's 'folly' or 'ice-box'", "A desire to secure Pacific whaling routes - nicknamed 'Seward's Gamble'", "Concern over Japanese naval expansion - nicknamed 'Seward's Blunder'", "A gesture of goodwill toward Russia - nicknamed 'Seward's Gift'"],
-        answer: "Fear Britain would buy it and invade from Canada - nicknamed Seward's 'folly' or 'ice-box'",
-        feedback: "Alaska was purchased for $7.2 million in 1867 partly out of fear Britain could purchase it and invade from Canada. It expanded American influence in the Pacific as an extension of Manifest Destiny, though few understood the motive, and it became known as Seward's 'folly' or 'ice-box'."
+        topic: "Wilson's Labour Governments 1964-70",
+        question: "Why did Labour lose the 1970 general election?",
+        options: ["Key industries declined, unemployment rose from 400,000 to 600,000, and ongoing issues with the pound, poverty, and trade unions eroded support", "Heath ran a brilliant campaign winning over traditional Labour voters in northern cities", "The 1967 devaluation caused a deep recession from which Labour never recovered", "Wilson resigned before the election and Labour failed to unite behind a new leader"],
+        answer: "Key industries declined, unemployment rose from 400,000 to 600,000, and ongoing issues with the pound, poverty, and trade unions eroded support",
+        feedback: "Many traditional supporters felt the government had failed to live up to its promises. Key industries - shipbuilding, coal mining, railway - continued to decline. Unemployment rose from 400,000 to just over 600,000 by 1970."
     },
     {
-        topic: "US Foreign Policy",
-        question: "What happened when the Dominican Republic offered itself for US annexation in 1869?",
-        options: ["The US annexed it but granted immediate self-governance", "Congress approved it unanimously as part of Reconstruction", "The Senate refused, partly over concerns about reducing white American influence and Reconstruction preoccupations", "Grant personally rejected the offer before it reached the Senate"],
-        answer: "The Senate refused, partly over concerns about reducing white American influence and Reconstruction preoccupations",
-        feedback: "Grant lobbied the Senate heavily for annexation, but it refused - partly due to concerns about reducing the influence of white Americans if admitted, and because Congress was preoccupied with Reconstruction and had little interest in expansion."
+        topic: "Wilson's Labour Governments 1964-70",
+        question: "What was Labour's majority after the 1966 general election?",
+        options: ["4 seats", "150 seats", "30 seats", "96 seats"],
+        answer: "96 seats",
+        feedback: "The 1966 general election saw Labour win a 96-seat majority - the highest share of the vote since 1945. This gave Wilson the mandate to pursue his modernising agenda, though economic problems soon undermined his government."
     },
     {
-        topic: "US Foreign Policy",
-        question: "How was the US-Britain dispute over Civil War-era damages eventually settled in 1872?",
-        options: ["The US dropped all claims in return for tariff-free Canadian trade", "Britain ceded a strip of Canadian territory to the US", "Britain paid the full $2 billion originally demanded by Washington", "Britain agreed to pay $15.5 million for Confederate commerce raiders built in its shipyards"],
-        answer: "Britain agreed to pay $15.5 million for Confederate commerce raiders built in its shipyards",
-        feedback: "The US originally wanted $2 billion or the ceding of Canada as compensation for Britain's Civil War involvement. After Canada became self-governing in 1867 and the US permitted Fenian border raids 1866-71, the dispute was settled in 1872 with Britain agreeing to pay $15.5 million for Confederate commerce raiders built in its shipyards."
+        topic: "Wilson's Labour Governments 1964-70",
+        question: "What was the 800 million pound BOP deficit that Wilson inherited, and why did it matter?",
+        options: ["It forced immediate devaluation of the pound in 1964", "It was a minor inconvenience that Wilson resolved within a year through modest cuts", "It led Wilson to impose savage spending cuts that caused a recession", "It was a major constraint - Wilson refused devaluation, borrowed from the IMF, held wages down, but was forced to devalue in 1967"],
+        answer: "It was a major constraint - Wilson refused devaluation, borrowed from the IMF, held wages down, but was forced to devalue in 1967",
+        feedback: "Wilson inherited an 800 million pound BOP deficit from the Conservatives. He refused devaluation, Chancellor Callaghan borrowed heavily from the IMF and held wages down while raising import duties. But the pound was finally devalued by 14% in November 1967 - a political catastrophe."
     },
     {
-        topic: "US Foreign Policy",
-        question: "What trade arrangement did Hamilton Fish arrange with Hawaii in 1873?",
-        options: ["A pact banning American sugar growers from settling on the islands", "A defence treaty aimed at deterring Japanese expansion", "An agreement ceding Pearl Harbor directly to the US Navy", "A treaty paving the way for later annexation, followed by a US naval base in 1887"],
-        answer: "A treaty paving the way for later annexation, followed by a US naval base in 1887",
-        feedback: "High US import tariffs on Hawaiian sugar had left Hawaii unhappy while American goods entered cheaply. In 1873, Hamilton Fish arranged a new trade treaty, paving the way for annexation in the 1890s, and a US naval base was established in Hawaii in 1887."
+        topic: "Liberal Legislation 1960s",
+        question: "What were the cases of Derek Bentley and Ruth Ellis, and how did they shape opinion on capital punishment?",
+        options: ["Both were pardoned posthumously by Parliament, leading directly to the abolition debate", "Both were convicted for murders they clearly committed but the brutality of executions caused public revulsion", "Bentley was hanged despite having a mental age of a child, while Ellis shot an abusive partner who had caused her a miscarriage - 600 letters called for her reprieve", "Both were exonerated after wrongful convictions, demonstrating the risk of executing the innocent"],
+        answer: "Bentley was hanged despite having a mental age of a child, while Ellis shot an abusive partner who had caused her a miscarriage - 600 letters called for her reprieve",
+        feedback: "Bentley had a mental age of a child yet was hanged because his younger accomplice Craig, who fired the shot, was too young to hang. Ruth Ellis shot an abusive boyfriend who had caused her a miscarriage by punching her in the stomach. 600 letters called for a reprieve."
     },
     {
-        topic: "US Foreign Policy",
-        question: "What did an 1882 naval review find about the state of the US fleet?",
-        options: ["Of 140 ships on the naval list, only 42 were operational", "The fleet had grown to over 300 fully operational ships", "The navy had overtaken Britain to rank first in the world", "Every ship on the naval list was a modern steam vessel"],
-        answer: "Of 140 ships on the naval list, only 42 were operational",
-        feedback: "A review in 1882 found that of 140 ships on the naval list, only 42 were operational - Representative John D. Long described it as 'an alphabet of floating tubs', reflecting little interest in imperial expansion in the 1870s-80s despite growing calls to build up the navy."
+        topic: "Liberal Legislation 1960s",
+        question: "What was the background to the Sexual Offences Act 1967?",
+        options: ["American pressure to modernise Britain's laws as a condition of continued financial support", "The 1957 Wolfenden Report called for decriminalisation of homosexual acts - backbencher Leo Abse led the resulting campaign", "The Act was introduced following a series of high-profile prosecutions of prominent gay men", "The Act was introduced following a government inquiry into sexual crimes against women"],
+        answer: "The 1957 Wolfenden Report called for decriminalisation of homosexual acts - backbencher Leo Abse led the resulting campaign",
+        feedback: "The 1957 Wolfenden Report called for decriminalisation. The Homosexual Law Reform Society campaigned since 1958. Backbencher Leo Abse led the campaign resulting in the 1967 Act. However, the age of consent was 21, privacy was narrowly defined, and Abse concluded the Act would be criticised for not going far enough."
     },
     {
-        topic: "US Foreign Policy",
-        question: "What was the outcome of the 1889 Pan-American Conference organised by Secretary of State James Blaine?",
-        options: ["It collapsed entirely with no agreement of any kind", "It produced a full customs union signed by all 18 nations", "Delegates settled for reciprocity agreements and a weak arbitration system signed by less than half of them", "It created a joint US-Latin American military alliance"],
-        answer: "Delegates settled for reciprocity agreements and a weak arbitration system signed by less than half of them",
-        feedback: "Blaine first advocated a Pan-American conference in 1881; delegates from 18 countries met in Washington in October 1889 aiming for a customs union and arbitration system, but settled for reciprocity agreements and a weak arbitration system signed by less than half the delegates - though it set a precedent for future cooperation."
+        topic: "Liberal Legislation 1960s",
+        question: "What was the situation with abortion before the 1967 Abortion Act?",
+        options: ["Abortion was legal in all circumstances up to 12 weeks", "Private clinics were only accessible to the wealthy while others relied on dangerous backstreet abortions - 100,000-200,000 per year", "Abortion was legal but unavailable on the NHS, causing inequality of access", "Abortion was legal only when the mother's life was at risk, requiring three doctors' approval"],
+        answer: "Private clinics were only accessible to the wealthy while others relied on dangerous backstreet abortions - 100,000-200,000 per year",
+        feedback: "Private clinics were only accessible to upper classes. Others relied on dangerous backstreet abortions - 100,000-200,000 per year with 35,000 admitted to hospital. The Thalidomide disaster, in which a drug caused horrible birth defects from 1959-62, massively swayed public opinion."
     },
     {
-        topic: "US Foreign Policy",
-        question: "According to Harold Evans' 'Accidental Empire' interpretation, what decided the annexation of the Philippines?",
-        options: ["The deciding vote of Vice-President Garrett Augustus Hobart", "A unanimous Senate vote driven by economic necessity", "A direct executive order signed by McKinley alone", "A referendum held among Filipino provincial elites"],
-        answer: "The deciding vote of Vice-President Garrett Augustus Hobart",
-        feedback: "Harold Evans argues the USA never sought an empire at all, and that the decision to annex the Philippines came down to the deciding vote of Vice-President Garrett Augustus Hobart. Evans insists the US did not economically need an empire since it already traded heavily with Britain."
+        topic: "Liberal Legislation 1960s",
+        question: "What did the Divorce Reform Act 1969 change?",
+        options: ["It made divorce available on demand after a 6-month cooling off period", "It banned divorce for the first five years of marriage", "It removed the requirement to prove fault - couples could divorce after 2 years separation if both agreed, or 5 if only one agreed", "It extended legal aid to cover divorce proceedings for the first time"],
+        answer: "It removed the requirement to prove fault - couples could divorce after 2 years separation if both agreed, or 5 if only one agreed",
+        feedback: "The Divorce Reform Act 1969 removed the requirement to prove fault, ending the need for private investigators only the wealthy could afford. Couples could divorce after 2 years separation if both agreed, or 5 years if only one agreed. Divorce rates rose from 7% to nearly half by the 1970s."
     },
     {
-        topic: "US Foreign Policy",
-        question: "What happened to Cubans in Spanish concentration camps during the 1895 Cuban Revolution led by Jose Marti?",
-        options: ["Around 95,000 Cubans died from disease and malnutrition", "Most detainees were released within weeks under US pressure", "The camps mainly held captured American sailors", "Fewer than 5,000 Cubans passed through the camp system"],
-        answer: "Around 95,000 Cubans died from disease and malnutrition",
-        feedback: "In 1895, Cuban revolutionary Jose Marti led an expedition to seize power, sparking a brutal fight for independence in which 95,000 Cubans died from disease and malnutrition in Spanish concentration camps."
+        topic: "Liberal Legislation 1960s",
+        question: "What did the Theatre Act 1968 achieve?",
+        options: ["It abolished stage censorship - scripts had previously needed to be licensed through the Lord Chamberlain's office", "It imposed new censorship rules on theatre to counteract the permissive society", "It introduced government funding for regional theatres for the first time", "It required all theatre productions to carry age ratings similar to film certificates"],
+        answer: "It abolished stage censorship - scripts had previously needed to be licensed through the Lord Chamberlain's office",
+        feedback: "The Theatre Act 1968 abolished stage censorship. Until this point scripts had to be licensed through the Lord Chamberlain's office. Backed by Labour backbencher George Strauss and supported by Roy Jenkins, it enabled writers to experiment with new styles."
     },
     {
-        topic: "US Foreign Policy",
-        question: "What interpretation does Frederick Jackson Turner offer linking westward expansion and foreign policy?",
-        options: ["That westward expansion was a form of imperialism, and once it ended America turned to foreign ventures", "That westward expansion permanently delayed any American interest in empire", "That westward expansion was unrelated to the later drive for overseas territory", "That westward expansion was primarily a response to European pressure"],
-        answer: "That westward expansion was a form of imperialism, and once it ended America turned to foreign ventures",
-        feedback: "Historians such as Frederick Jackson Turner argue that westward expansion in the second half of the 19th century was itself a form of imperialism, and that once this era ended, America then turned its attention to foreign ventures overseas."
+        topic: "Liberal Legislation 1960s",
+        question: "What was the Murder (Abolition of Death Penalty) Act 1965?",
+        options: ["It transferred the decision to impose the death penalty from judges to juries", "It abolished the death penalty on a trial basis for 5 years, then made permanent in 1969", "It reduced the death penalty to cases of multiple murder only", "It permanently abolished the death penalty and introduced life imprisonment immediately"],
+        answer: "It abolished the death penalty on a trial basis for 5 years, then made permanent in 1969",
+        feedback: "The Murder (Abolition of Death Penalty) Act 1965 abolished the death penalty on a trial basis for 5 years, then made permanent in 1969. Prisoner beating ceased in 1967. Jenkins also introduced majority jury verdicts - 10/12 rather than full unanimity. Despite these reforms, the rate of violent crime went up."
     },
     {
-        topic: "US Foreign Policy",
-        question: "What did Secretary of State John Hay call the Spanish-American War?",
-        options: ["A 'necessary evil'", "'America's great trial'", "A 'Splendid Little War'", "A 'reluctant crusade'"],
-        answer: "A 'Splendid Little War'",
-        feedback: "The Spanish-American War was very successful for the US - Secretary of State John Hay called it a 'Splendid Little War'. Fighting lasted only a few months, fewer than 400 Americans died in combat (though 5,000 died of disease), and Theodore Roosevelt rose to fame leading the 'Rough Riders'."
+        topic: "Social and Cultural Change 1960s",
+        question: "How did television transform British society in the 1960s?",
+        options: ["Television was exclusively a BBC monopoly until 1970 maintaining strict public broadcasting standards", "From two thirds never having seen a TV in 1949, there were 13 million licence holders by 1964 - Coronation Street had 20 million viewers by 1961", "Television primarily reinforced conservative values throughout the decade", "Television remained a luxury item throughout the 1960s, only reaching 30% of households by 1970"],
+        answer: "From two thirds never having seen a TV in 1949, there were 13 million licence holders by 1964 - Coronation Street had 20 million viewers by 1961",
+        feedback: "Two thirds of the population had never seen a TV in 1949. The 1953 Coronation took viewers from 1.5 million to 3 million overnight. By 1964 there were 13 million licence holders. ITV launched in 1955. Coronation Street had 20+ million viewers by October 1961."
     },
     {
-        topic: "US Foreign Policy",
-        question: "According to William A. Williams, what was the primary motive behind American expansion in the 1890s?",
-        options: ["A need for overseas markets, especially after the Depression of 1893", "A wish to spread Protestant missionary influence abroad", "Pressure from European allies to join their colonial ventures", "A purely symbolic drive for military prestige"],
-        answer: "A need for overseas markets, especially after the Depression of 1893",
-        feedback: "William A. Williams argued the need for markets was the primary motive for expansion, especially following the Depression of 1893, as the US faced farm produce surpluses and needed overseas markets to absorb them."
+        topic: "Social and Cultural Change 1960s",
+        question: "How did pirate radio emerge and how did the government respond?",
+        options: ["Pirate radio was tolerated as a harmless novelty and eventually absorbed into the BBC without legislation", "The government licensed pirate stations as commercial radio, creating a mixed broadcasting economy", "Radio Caroline launched in 1964 from a ship off Essex - the government shut offshore stations down in 1967 and launched Radio One", "Pirate radio was immediately suppressed by the Post Office, which jammed all unlicensed broadcasts"],
+        answer: "Radio Caroline launched in 1964 from a ship off Essex - the government shut offshore stations down in 1967 and launched Radio One",
+        feedback: "At the start of the 1960s the BBC had no station for popular music. Radio Caroline launched in 1964 from a ship off the Essex coast. The government introduced the Marine Broadcasting Act 1967 to shut down offshore stations, then launched Radio One - recruiting former pirate DJs like Tony Blackburn."
     },
     {
-        topic: "US Foreign Policy",
-        question: "What does the historical term 'preclusive imperialism', coined by William Langer, refer to?",
-        options: ["Taking colonies to prevent other countries from taking them first", "Withdrawing from colonies before a rival power can contest them", "Colonising territory purely for religious conversion", "Imperial expansion driven solely by domestic unemployment"],
-        answer: "Taking colonies to prevent other countries from taking them first",
-        feedback: "'Preclusive imperialism', a term first used by historian William Langer, refers to the idea that countries take on colonies to prevent other countries from doing so."
+        topic: "Social and Cultural Change 1960s",
+        question: "What were the limits of the 'permissive society'?",
+        options: ["There were no significant limits - British society was transformed root and branch by liberal attitudes", "The permissive society was limited entirely to London with no impact on provincial Britain", "Religious opposition from Catholic and Anglican churches successfully blocked most permissive legislation", "A 1969 survey showed only 5% welcomed easier laws as the most important change, and surveys found most young people were virgins on marriage"],
+        answer: "A 1969 survey showed only 5% welcomed easier laws as the most important change, and surveys found most young people were virgins on marriage",
+        feedback: "A New Society survey in 1969 showed only 5% welcomed easier laws as the most important 60s change. 77% thought too much publicity was given to sex, and 71% believed murderers ought to be hanged. Surveys by Schofield and Gorer found promiscuity was not common teenage behaviour."
     },
     {
-        topic: "US Foreign Policy",
-        question: "How did the 1898-99 Samoa crisis resolve as an example of preclusive imperialism?",
-        options: ["The US withdrew entirely, leaving Samoa fully independent", "The Samoan monarchy was abolished and Samoa split between a US protectorate in the east and a German colony in the west", "Germany took full control after defeating British and American forces", "Britain retained sole control over the entire island chain"],
-        answer: "The Samoan monarchy was abolished and Samoa split between a US protectorate in the east and a German colony in the west",
-        feedback: "During an 1898 Samoan civil war, the US and Britain backed the opposing side to Germany. In 1899 the three powers abolished the Samoan monarchy and signed the Tripartite Convention: Britain relinquished its claim, the US established a protectorate in Eastern Samoa, and Western Samoa became a German colony."
+        topic: "Social and Cultural Change 1960s",
+        question: "How much did ITV advertising revenues grow between 1956 and 1961?",
+        options: ["From 20 million to 60 million pounds", "From 5 million to 30 million pounds", "From 8 million to 50 million pounds", "From 13 million to 93 million pounds"],
+        answer: "From 13 million to 93 million pounds",
+        feedback: "ITV proved a 'licence to print money' - advertising revenue grew from 13 million pounds in 1956 to 93 million pounds in 1961. Lord Reith, the BBC's first Director-General, likened ITV to 'smallpox, bubonic plague and the black death'."
     },
     {
-        topic: "US Foreign Policy",
-        question: "What does historian Walter McDougall's 'Progressive Imperialism' interpretation suggest motivated US expansion?",
-        options: ["A wish to copy British colonial administrative structures exactly", "A desire to improve the lives of non-Americans, such as removing yellow fever and building hospitals and schools in Cuba", "A need to distract the public from domestic labour unrest", "A purely cynical drive for territorial control alone"],
-        answer: "A desire to improve the lives of non-Americans, such as removing yellow fever and building hospitals and schools in Cuba",
-        feedback: "Walter McDougall suggests US imperialism was motivated by a desire to improve the lives of non-Americans - shown by the removal of yellow fever in Cuba and the building of hospitals and schools - as the US sought to export its values and tailor nations closer to its own example."
+        topic: "Social and Cultural Change 1960s",
+        question: "What was Mary Whitehouse's campaign and what did it achieve?",
+        options: ["She successfully had ITV's licence revoked and forced it to adopt BBC-style public service obligations", "She successfully lobbied Parliament to introduce a Broadcasting Standards Act", "She led the Clean Up TV campaign attracting nearly 500,000 petitions, but ultimately failed to impact programmes shown", "Her campaign was widely ridiculed and attracted fewer than 10,000 supporters"],
+        answer: "She led the Clean Up TV campaign attracting nearly 500,000 petitions, but ultimately failed to impact programmes shown",
+        feedback: "Mary Whitehouse led the Clean Up TV campaign, attracting nearly 500,000 petitions. This led to the National Viewers and Listeners Association in 1965, soon with 100,000 members. But it failed to impact programmes shown. Michael Grade put it: 'she really wanted television to be propaganda for a very moral view of the world'."
     },
     {
-        topic: "US Foreign Policy",
-        question: "What did the Teller Amendment of April 1898 forswear, and what territory did the US still acquire from the war?",
-        options: ["It forswore any naval bases in Cuba, though the US annexed the island fully", "It forswore Philippine annexation, though the US annexed Cuba outright", "It forswore Cuban annexation, though the US still acquired the Philippines, Puerto Rico and Guam", "It forswore all territorial gains, and the US acquired nothing"],
-        answer: "It forswore Cuban annexation, though the US still acquired the Philippines, Puerto Rico and Guam",
-        feedback: "The Teller Amendment of April 1898 forswore American annexation of Cuba. However, the US did acquire the Philippines, Puerto Rico and Guam as part of the war, and it also annexed Hawaii around the same time. Cuba was not annexed, but a permanent US naval base was set up there."
+        topic: "Social and Cultural Change 1960s",
+        question: "What percentage of May 1965's top 10 US singles chart positions were held by British acts?",
+        options: ["5 out of 10", "9 out of 10", "7 out of 10", "All 10 out of 10"],
+        answer: "9 out of 10",
+        feedback: "In May 1965, British records held 9 out of 10 top places in the US singles chart, demonstrating the extraordinary global impact of British pop music - the Beatles, Rolling Stones, and others - during the 1960s."
     },
     {
-        topic: "US Foreign Policy",
-        question: "What actions did Theodore Roosevelt take as Assistant Secretary of the Navy just before the Spanish-American War?",
-        options: ["He resigned in protest against war preparations", "While his boss was away, he ordered ammunition, requested unlimited naval recruitment, and ordered the Asiatic squadron to prepare to seize the Philippines", "He was dismissed for insubordination shortly before war began", "He personally negotiated a peace settlement with Spanish diplomats"],
-        answer: "While his boss was away, he ordered ammunition, requested unlimited naval recruitment, and ordered the Asiatic squadron to prepare to seize the Philippines",
-        feedback: "While his boss, the Secretary of the Navy, went to the osteopath at lunch, Theodore Roosevelt began giving orders - requesting ammunition, asking Congress for unlimited recruitment of seamen, and ordering the Asiatic squadron to go to Hong Kong with standing orders to seize the Philippines from Spain if war broke out."
+        topic: "Women's Rights 1964-70",
+        question: "What was the Ford Dagenham Strike of 1968 and what did it lead to?",
+        options: ["Male workers struck in support of female colleagues' equal pay demands, winning immediate equality", "Women sewing machinists walked out over a regrading leaving them 15% below male rates - it led directly to the 1970 Equal Pay Act", "Female workers struck demanding access to the same training schemes as men", "A wildcat strike by women workers that the TUC refused to support, highlighting union sexism"],
+        answer: "Women sewing machinists walked out over a regrading leaving them 15% below male rates - it led directly to the 1970 Equal Pay Act",
+        feedback: "Women sewing machinists at Ford's Dagenham plant walked out in 1968, halting car production. The regrading left them 15% below the male rate. Barbara Castle intervened - their pay was raised to 8% below men's rate. Only by 1984 was 95% of men's rate secured. It led directly to the 1970 Equal Pay Act."
     },
     {
-        topic: "US Foreign Policy",
-        question: "What is the likely true cause of the USS Maine explosion, and how did the American press respond?",
-        options: ["An internal error, though the press quickly blamed Spain with 'Remember the Maine, to Hell with Spain!'", "A Spanish naval mine, prompting an immediate declaration of war by Congress", "Cuban rebel sabotage, which the press deliberately downplayed", "Faulty American ammunition, which the press blamed on domestic contractors"],
-        answer: "An internal error, though the press quickly blamed Spain with 'Remember the Maine, to Hell with Spain!'",
-        feedback: "William McKinley sent the USS Maine to Havana to protect American interests after a January 1898 riot. On 15 February an explosion sank the ship, killing 266 sailors - likely the result of an internal error - but the American press quickly blamed Spain, rallying behind 'Remember the Maine, to Hell with Spain!'"
+        topic: "Women's Rights 1964-70",
+        question: "What proportion of the labour force were women in 1951 compared to 1971?",
+        options: ["20% in 1951 rising to 28% in 1971", "35% in 1951 rising to 42% in 1971", "25% in 1951 rising to 30% in 1971", "31% in 1951 rising to 37% in 1971"],
+        answer: "31% in 1951 rising to 37% in 1971",
+        feedback: "Women rose from 31% of the total labour force in 1951 to 37% in 1971. However, a 1965 Ministry of Labour survey found most women employed in low skill, low pay jobs - only 5% were managers, the same figure in 1970."
     },
     {
-        topic: "US Foreign Policy",
-        question: "What did Theodore Roosevelt argue was necessary for America to remain a great power?",
-        options: ["That America must strive to play a great part in the world or be passed by bolder, stronger peoples", "That the US should avoid all foreign contests to conserve its resources", "That America should pursue economic strength while avoiding military engagement entirely", "That the US should form a permanent formal alliance with Britain"],
-        answer: "That America must strive to play a great part in the world or be passed by bolder, stronger peoples",
-        feedback: "Roosevelt declared: 'if we Americans are to be a really great power we must strive to play a really great part in the world. If we shrink from the hard contests, then bolder and stronger peoples will pass us by and win for themselves the domination of the world.'"
+        topic: "Women's Rights 1964-70",
+        question: "What were the limitations of the Women's Liberation Movement?",
+        options: ["Male left-wing comrades expected women to 'lick envelopes and make tea'; popular magazines kept revisiting 'getting and keeping your man'; and sexual freedom created new objectification", "It failed entirely to achieve any legislative change during the 1960s and 1970s", "It was entirely middle class with no connection to working class women's concerns", "The movement was illegal under obscenity laws and its leaders were frequently imprisoned"],
+        answer: "Male left-wing comrades expected women to 'lick envelopes and make tea'; popular magazines kept revisiting 'getting and keeping your man'; and sexual freedom created new objectification",
+        feedback: "Male comrades on the left expected women to 'lick envelopes and make tea rather than make speeches'. Popular publications like Woman's Own constantly revisited 'getting and keeping your man'. Sexual freedom led to new objectification - women were increasingly sexualised rather than liberated."
     },
     {
-        topic: "US Foreign Policy",
-        question: "What was William McKinley's general stance on the prospect of war with Spain?",
-        options: ["He pushed aggressively for war to shore up his public standing", "As a Civil War veteran who had seen much death, he held back from war, being an isolationist", "He remained indifferent, deferring the whole decision to Congress", "He supported war mainly to satisfy naval expansionists like Mahan"],
-        answer: "As a Civil War veteran who had seen much death, he held back from war, being an isolationist",
-        feedback: "William McKinley was an isolationist who saw many reasons to hold back from war with Spain. As a Civil War veteran who had witnessed a great deal of death, he did not wish to go steadfastly into warfare."
+        topic: "Immigration and Race 1964-70",
+        question: "What was the Commonwealth Immigrants Act 1968 and why was it controversial?",
+        options: ["It introduced a language test for all Commonwealth immigrants seeking permanent residence", "Triggered by the Kenyan Asian influx, it restricted citizenship to those with a parent or grandparent born in the UK", "It banned all new Commonwealth immigration regardless of passport status", "It reduced work vouchers to 8,500 per year with broad parliamentary support"],
+        answer: "Triggered by the Kenyan Asian influx, it restricted citizenship to those with a parent or grandparent born in the UK",
+        feedback: "When Kenya gained independence in 1963, 40,000 Asians held British passports. 13,000 arrived in the first two months of 1967 alone. The emergency Act restricted citizenship to those with at least one parent or grandparent born in the UK - effectively excluding Kenyan Asians. 35 Labour, 15 Tory, and all Liberal MPs voted against it."
     },
     {
-        topic: "US Foreign Policy",
-        question: "What foreign policy stance did Senator Henry Cabot Lodge support?",
-        options: ["Reliance on economic rather than military power abroad", "A forward-looking, expansionist policy based on modern sea power", "Strict isolationism modelled on Washington's Farewell Address", "Alignment with Bryan's anti-imperialist coalition"],
-        answer: "A forward-looking, expansionist policy based on modern sea power",
-        feedback: "Senator Henry Cabot Lodge was an expansionist who supported a forward-looking foreign policy based on modern sea power."
+        topic: "Immigration and Race 1964-70",
+        question: "What was Enoch Powell's 'Rivers of Blood' speech?",
+        options: ["A private letter to the Prime Minister leaked to the press calling for voluntary repatriation", "A measured parliamentary speech calling for immigration controls, widely supported by both parties", "A House of Commons speech that led directly to the Race Relations Act 1968 being strengthened", "A speech predicting racial violence and arguing the Race Relations Bill would give 'the black man the whip hand' - Heath sacked him, yet 74% of a poll supported Powell"],
+        answer: "A speech predicting racial violence and arguing the Race Relations Bill would give 'the black man the whip hand' - Heath sacked him, yet 74% of a poll supported Powell",
+        feedback: "Powell's speech predicted racial violence: 'I seem to see the Tiber foaming with much blood'. He argued the Race Relations Bill would mean 'the black man will have the whip hand over the white man'. Heath sacked him from the shadow cabinet, yet 74% of a poll supported Powell, 80% wanted stricter controls, and he received 43,000 letters within weeks."
     },
     {
-        topic: "US Foreign Policy",
-        question: "What was Alfred Thayer Mahan's role and relationship to Theodore Roosevelt?",
-        options: ["An isolationist senator who repeatedly opposed Roosevelt's naval policy", "A Spanish diplomat who negotiated directly with Roosevelt during the war", "A journalist who wrote critically of Roosevelt's expansionist views", "A naval commander and theorist, close friend and supporter of Roosevelt, who wrote 'The Influence of Sea Power Upon History' in 1890"],
-        answer: "A naval commander and theorist, close friend and supporter of Roosevelt, who wrote 'The Influence of Sea Power Upon History' in 1890",
-        feedback: "Alfred Thayer Mahan was a naval commander and theorist, and an expansionist who supported forward-looking foreign policy based on naval military power. He was a close friend and supporter of Theodore Roosevelt, and famously wrote 'The Influence of Sea Power Upon History' in 1890."
+        topic: "Immigration and Race 1964-70",
+        question: "How many Kenyan Asians arrived in the first two months of 1967?",
+        options: ["Around 7,000", "Around 20,000", "Around 13,000", "Around 3,000"],
+        answer: "Around 13,000",
+        feedback: "Around 13,000 Kenyan Asians arrived in the first two months of 1967 alone - prompting the emergency Commonwealth Immigrants Act 1968 which restricted UK citizenship to those with at least one parent or grandparent born in the UK."
     },
     {
-        topic: "US Foreign Policy",
-        question: "What was William Jennings Bryan's criticism of expansionists like Theodore Roosevelt?",
-        options: ["That they favoured Britain's interests over those of Latin America", "That they were too slow in extending American influence abroad", "That they ignored the economic benefits overseas markets could bring", "That they were immoral and betrayed the ideals of Washington and the forefathers' pacifist beliefs"],
-        answer: "That they were immoral and betrayed the ideals of Washington and the forefathers' pacifist beliefs",
-        feedback: "William Jennings Bryan was an isolationist who attacked figures like Theodore Roosevelt for being immoral and betraying the ideals of George Washington and the forefathers' pacifist beliefs."
+        topic: "Northern Ireland 1964-70",
+        question: "What was the Battle of the Bogside in 1969?",
+        options: ["Skirmishes after the Apprentice Boys march rapidly escalated - 8 were killed, 750 injured, and 2.25 million pounds in damage caused", "A siege of the Bogside by British troops that ended with IRA surrender", "An IRA attack on the RUC that killed 15 police officers", "A loyalist attack on Catholic homes in Belfast that triggered British Army deployment"],
+        answer: "Skirmishes after the Apprentice Boys march rapidly escalated - 8 were killed, 750 injured, and 2.25 million pounds in damage caused",
+        feedback: "The Apprentice Boys were permitted to march through Londonderry, passing close to the Catholic Bogside. Skirmishes rapidly escalated into a full-scale uprising. The RUC used tear gas and baton charges. 8 were killed by the RUC and B Specials, at least 750 injured, and 2.25 million pounds in compensation was owed."
     },
     {
-        topic: "US Foreign Policy",
-        question: "How did the 1893 economic downturn influence American foreign policy thinking?",
-        options: ["It led directly to the immediate annexation of Alaska", "Fear that the domestic market was saturated drove a push to acquire overseas outlets for raw materials and to relieve labour tensions", "It caused the US to abandon overseas ambitions entirely to focus on recovery", "It prompted an immediate formal alliance with Britain to stabilise trade"],
-        answer: "Fear that the domestic market was saturated drove a push to acquire overseas outlets for raw materials and to relieve labour tensions",
-        feedback: "By 1893, the American economy entered a downturn beginning a four-year depression. Fear that the domestic market had been saturated meant overseas outlets were sought, since overseas possessions could provide cheap raw materials and outward expansion could relieve domestic labour tensions."
+        topic: "Northern Ireland 1964-70",
+        question: "What was the impact of the Falls Road Curfew of 1970?",
+        options: ["It led to the Sunningdale Agreement as both sides sought to de-escalate tensions", "It successfully suppressed IRA activity and reduced violence for the next two years", "The army found 100 weapons but caused considerable damage and 4 deaths - overnight, Catholic opinion turned from neutral to outright hostility", "It was welcomed by Catholic communities as proof the army was targeting IRA gun caches"],
+        answer: "The army found 100 weapons but caused considerable damage and 4 deaths - overnight, Catholic opinion turned from neutral to outright hostility",
+        feedback: "The Falls Road curfew of 1970 saw the army find 100 weapons, but considerable damage was done to households and 4 people died - none with any IRA connection. Overnight, population sentiment turned from neutral or sympathetic to the military presence to outright hatred."
     },
     {
-        topic: "US Foreign Policy",
-        question: "What was established in Samoa in 1889 involving the US, Britain and Germany?",
-        options: ["A demilitarised zone barred to all foreign involvement", "A German-only colonial administration over the whole chain", "A joint protectorate to develop trade with Asia", "A full US annexation of the entire island chain"],
-        answer: "A joint protectorate to develop trade with Asia",
-        feedback: "In 1889, a joint protectorate was established with the US, Britain and Germany in Samoa to develop trade with Asia - a precursor to the later Tripartite Convention that formally divided the islands."
+        topic: "Education Reform 1960s",
+        question: "What was Tony Crosland's Circular 10/65?",
+        options: ["Rather than ordering comprehensivisation, it requested it - making funding for new school buildings available only for comprehensives", "It ordered all local authorities to immediately convert grammar schools to comprehensives", "It introduced the national curriculum for the first time", "It created the polytechnic system by converting technical colleges into degree-awarding institutions"],
+        answer: "Rather than ordering comprehensivisation, it requested it - making funding for new school buildings available only for comprehensives",
+        feedback: "Crosland accelerated the shift to comprehensives via Circular 10/65, making funding for new school buildings only available for comprehensives. He privately declared: 'If it's the last thing I do, I'm going to destroy every f***ing grammar school in England. And Wales. And Northern Ireland.' Change had already begun - 90 of 146 authorities were moving to comprehensives by 1962."
     },
     {
-        topic: "US Foreign Policy",
-        question: "How did fears about European imperialism and the balance of power shape US foreign policy thinking?",
-        options: ["Americans believed European colonial growth posed no real risk to US power", "European imperialism had essentially no influence on American expansionist thought", "The US responded mainly by cutting diplomatic ties with European powers", "Social Darwinist arguments spreading from Europe gave racial justification for expansion, amid fears the balance of power could shift against the US"],
-        answer: "Social Darwinist arguments spreading from Europe gave racial justification for expansion, amid fears the balance of power could shift against the US",
-        feedback: "The US was concerned that as European empires grew, American power would be diminished. Social Darwinist arguments spreading from Europe gave Americans a racial justification for expansion. Between 1875 and 1914, a quarter of the world was claimed as colonies - if the US did not join the imperial 'club', the balance of power could shift against it."
+        topic: "Education Reform 1960s",
+        question: "What was the Open University and why was Wilson proud of it?",
+        options: ["High quality degree-level learning taught by radio and TV for those who had never attended university - by 1980 it had 70,000 students", "A distance learning programme exclusively for women returning to work after raising children", "A government-funded adult literacy programme that expanded into higher education", "A network of evening classes bringing degree-level education to factory workers"],
+        answer: "High quality degree-level learning taught by radio and TV for those who had never attended university - by 1980 it had 70,000 students",
+        feedback: "Wilson said the Open University was what he most wanted to be remembered for. Jennie Lee was appointed to handle the project - her working class background was crucial. First students began January 1971, taught by radio and TV. Tory Ian Macleod called it 'blithering nonsense'. By 1980 it had 70,000 students, awarding more degrees than Oxbridge."
     },
     {
-        topic: "US Foreign Policy",
-        question: "How did the US respond to Britain's 1895 border dispute with Venezuela?",
-        options: ["The dispute escalated into a formal US-British war", "The US refused to get involved, citing strict neutrality", "The US openly sided with Britain against Venezuela's claims", "The US intervened, showing willingness to assert authority in Latin America under the Monroe Doctrine"],
-        answer: "The US intervened, showing willingness to assert authority in Latin America under the Monroe Doctrine",
-        feedback: "Britain fell into a border dispute with Venezuela in 1895, and the USA intervened - showing its willingness to assert authority in Latin America and demonstrating a more assertive application of the Monroe Doctrine."
+        topic: "Education Reform 1960s",
+        question: "What did the Robbins Report 1963 reveal about university attendance in Britain?",
+        options: ["Only 10% of Britain's youngsters attended its 30 universities vs 25% in France and 40% in the USA", "Only 4% of Britain's youngsters attended its 30 universities vs 12% in France and 25% in the USA", "Only 2% of Britain's youngsters attended its 30 universities vs 8% in France and 15% in the USA", "Only 8% of Britain's youngsters attended its 30 universities vs 20% in France and 35% in the USA"],
+        answer: "Only 4% of Britain's youngsters attended its 30 universities vs 12% in France and 25% in the USA",
+        feedback: "The Robbins Report 1963 revealed just 4% of Britain's youngsters attended its 30 universities vs 12% in France, 25% in the USA, with most following arts-related courses - few studying science and technology. This led to significant expansion of higher education."
     },
     {
-        topic: "US Foreign Policy",
-        question: "What was the position of the anti-expansion minority represented by figures like Twain, Carnegie, and Bryan?",
-        options: ["They supported expansion but insisted it be managed by Congress alone", "They argued economic and moral arguments for empire were unconvincing, urging the US not to abandon its unique democratic role", "They believed expansion was inevitable and should be embraced fully", "They focused their objections solely on naval spending levels"],
-        answer: "They argued economic and moral arguments for empire were unconvincing, urging the US not to abandon its unique democratic role",
-        feedback: "An important minority - including Twain, Carnegie and Bryan - campaigned against expansion, arguing that economic and moral arguments for empire were unconvincing, and urging the US not to give up its unique role as a powerful, democratic nation representing freedom."
+        topic: "Wilson and Foreign Policy",
+        question: "How did Wilson handle British military commitment to Vietnam?",
+        options: ["Wilson sent 5,000 British troops under pressure from President Johnson", "Wilson supported the US position publicly but privately lobbied Johnson for a ceasefire", "Wilson never sent a single regular soldier to Vietnam, despite enormous pressure from Johnson", "Wilson offered naval support but refused to commit ground troops"],
+        answer: "Wilson never sent a single regular soldier to Vietnam, despite enormous pressure from Johnson",
+        feedback: "Wilson never sent a single regular soldier to Vietnam. He needed US support for Rhodesian sanctions, and Americans wanted British involvement in Vietnam. He got Kosygin to agree to an American-approved peace plan, until Johnson changed his mind at the last minute."
     },
     {
-        topic: "US Foreign Policy",
-        question: "How did concerns about China and Japan shape American attitudes in the Pacific?",
-        options: ["American concerns focused exclusively on Chinese trade, with no attention to Japan", "Japan's rapid modernisation was welcomed as a stabilising force with no perceived threat", "The US had little meaningful interest in East Asian affairs during this period", "Instability in China and Japan's rapid post-1868 modernisation fuelled fears intensified by 'Yellow Peril' immigration anxieties"],
-        answer: "Instability in China and Japan's rapid post-1868 modernisation fuelled fears intensified by 'Yellow Peril' immigration anxieties",
-        feedback: "Instability in China led to greater American involvement in the Far East. Japan's startlingly fast modernisation after 1868 was seen as a threat to American Pacific interests, and these worries and 'Yellow Peril' sentiment were intensified by growing social tensions over Chinese and Japanese immigration."
+        topic: "Wilson and Foreign Policy",
+        question: "What was the Rhodesia Crisis and why did it embarrass Wilson?",
+        options: ["Wilson successfully negotiated a peaceful transition to Black majority rule in Rhodesia by 1970", "Wilson met Smith aboard HMS Tiger and HMS Fearless - Smith agreed to terms both times, then rejected them at home", "Rhodesia agreed to Black majority rule in 1968 following effective British economic sanctions", "Wilson sent troops to Rhodesia to enforce sanctions, leading to a minor military conflict"],
+        answer: "Wilson met Smith aboard HMS Tiger and HMS Fearless - Smith agreed to terms both times, then rejected them at home",
+        feedback: "By mid-1966 Smith's regime had dug in - sanctions had evaporated as Rhodesia traded through Mozambique and South Africa. Wilson met Smith aboard HMS Tiger in 1966 and HMS Fearless in 1968 - both times Smith agreed to packages then rejected them. Sandbrook said it symbolised 'British government's fading reputation'."
     },
     {
-        topic: "US Foreign Policy",
-        question: "Until the Spanish-American War, how did Americans generally restrict the scope of their overseas ambition?",
-        options: ["To international commerce, given their sense of democratic exceptionalism", "To formal alliances with sympathetic European monarchies", "To religious missionary work almost exclusively", "To military bases only, with little interest in trade"],
-        answer: "To international commerce, given their sense of democratic exceptionalism",
-        feedback: "Americans long deemed their democratic experiment exceptional, envisaging changing the world by the power of example. From the nation's founding until the Spanish-American War, Americans restricted the scope of their overseas ambition to international commerce."
-    },
-    {
-        topic: "US Foreign Policy",
-        question: "How far did American continental expansion go despite this restraint, before the Spanish-American War?",
-        options: ["It was limited entirely to peaceful treaty negotiations with no territorial gains", "It included seizing part of Mexico (1846-48) and purchasing Alaska (1867), but pushed no farther than the Pacific coast", "It stopped strictly at the original thirteen colonies' borders", "It extended overseas to Pacific islands well before 1890"],
-        answer: "It included seizing part of Mexico (1846-48) and purchasing Alaska (1867), but pushed no farther than the Pacific coast",
-        feedback: "Americans steadfastly expanded across North America - trampling on Native Americans, launching failed attempts to grab Canada, seizing a sizable chunk of Mexico in the 1846-48 war, and purchasing Alaska from Russia in 1867 - but pushed no farther than the Pacific coast."
-    },
-    {
-        topic: "US Foreign Policy",
-        question: "What guiding principle did George Washington lay out in his 1796 Farewell Address regarding foreign nations?",
-        options: ["Prioritising Latin American diplomacy over European ties", "Avoiding all trade with nations under monarchical rule", "Forming permanent military alliances with sympathetic republics", "Extending commercial relations while having as little political connection as possible"],
-        answer: "Extending commercial relations while having as little political connection as possible",
-        feedback: "Americans stuck to the statecraft laid out by Washington's 1796 Farewell Address: 'The great rule of conduct for us in regard to foreign nations is in extending our commercial relations, to have with them as little political connection as possible.'"
-    },
-    {
-        topic: "US Foreign Policy",
-        question: "How did US industrial growth between 1865 and 1898 relate to its isolationist foreign policy?",
-        options: ["Industrial decline forced the US into overseas expansion earlier than planned", "The US abandoned isolationism as soon as industrial growth began in earnest", "Industrial growth had essentially no bearing on foreign policy decisions", "Domestic development helped the economy take off - coal rose 800% and the US surpassed Britain in manufacturing by the mid-1880s - while geopolitical ambition was kept at bay"],
-        answer: "Domestic development helped the economy take off - coal rose 800% and the US surpassed Britain in manufacturing by the mid-1880s - while geopolitical ambition was kept at bay",
-        feedback: "Focus on domestic development helped the American economy take off. Between 1865-98 coal production rose 800% and railway mileage 567%; by the mid-1880s the US surpassed Britain in manufactured goods and steel. The Navy occasionally defended traders' interests, but regardless of who was in power, geopolitical ambition was kept at bay."
-    },
-    {
-        topic: "US Foreign Policy",
-        question: "What underlying belief drove America's long-standing avoidance of great-power entanglement?",
-        options: ["Pressure from Latin American allies insisting the US remain neutral", "A legal requirement written explicitly into the Constitution", "A belief that preserving their unique experiment in political and economic liberty required standing aloof from corrupting foreign influences", "A purely military calculation about chronic troop shortages"],
-        answer: "A belief that preserving their unique experiment in political and economic liberty required standing aloof from corrupting foreign influences",
-        feedback: "America long shunned great-power entanglement and overseas territories because it believed that preserving its unique experiment in political and economic liberty required standing aloof from the perils and corrupting influences that lay beyond its shores."
-    },
-    {
-        topic: "US Foreign Policy",
-        question: "What did Thomas Jefferson say about foreign entanglements, reflecting America's trade-dependent economy?",
-        options: ["'Trade with all, ally with none, fear none'", "'Commerce first, politics never'", "'Friendship abroad, isolation at home'", "'Peace, commerce, and honest friendship with all nations, entangling alliances with none'"],
-        answer: "'Peace, commerce, and honest friendship with all nations, entangling alliances with none'",
-        feedback: "The American economy was dependent on international trade from the outset, underscoring the need to avoid foreign entanglements that risked disrupting seaborne commerce. Thomas Jefferson insisted: 'Peace, commerce, and honest friendship with all nations, entangling alliances with none.'"
-    },
-    {
-        topic: "US Foreign Policy",
-        question: "What did Congregational minister Horace Bushnell's quotation reveal about a motive behind American isolationism?",
-        options: ["A legal argument about constitutional limits on immigration", "A purely economic argument about protecting domestic industry", "A religious argument focused mainly on funding missionary work", "A belief that the 'Saxon' and 'British family' stock was the noblest chosen to people the country, reflecting a desire to prevent dilution of the white population"],
-        answer: "A belief that the 'Saxon' and 'British family' stock was the noblest chosen to people the country, reflecting a desire to prevent dilution of the white population",
-        feedback: "Isolationism was also intended to prevent dilution of America's predominantly white population. Horace Bushnell said: 'out of all the inhabitants of the world... a select stock, the Saxon, and out of this the British family, the noblest of stock was chosen to people our country.'"
-    },
-    {
-        topic: "US Foreign Policy",
-        question: "What was Representative John Franklin Farnsworth's objection to annexing Santo Domingo in 1870?",
-        options: ["That it would integrate 'Indians, savages and negroes from every part of Western Africa' into the population", "That it would overextend the navy's already limited resources", "That it would cost far more to administer than Congress could justify", "That it would violate standing treaty obligations with Spain"],
-        answer: "That it would integrate 'Indians, savages and negroes from every part of Western Africa' into the population",
-        feedback: "Amid Congress's rejection of Grant's 1870 effort to annex Santo Domingo, Representative John Franklin Farnsworth recoiled at the prospect of integrating into the nation's population 'Indians, savages and negroes from every part of Western Africa' - reflecting racist attitudes that repeatedly sank expansion proposals."
-    },
-    {
-        topic: "US Foreign Policy",
-        question: "How did racist attitudes towards potential new populations affect broader US immigration policy from the 1880s?",
-        options: ["They only affected policy toward Latin America, leaving Asian immigration untouched", "They led to more open immigration policy to compensate for lost expansion", "They had essentially no measurable effect on immigration policy", "Fear of diluting the nation's citizenry led to tightening restrictions on immigration"],
-        answer: "Fear of diluting the nation's citizenry led to tightening restrictions on immigration",
-        feedback: "Racist attitudes repeatedly helped sink proposals to expand the union in the Caribbean, Latin America and the Pacific. Beginning in the 1880s, fear of diluting the nation's citizenry led to tightening restrictions on immigration."
-    },
-    {
-        topic: "US Foreign Policy",
-        question: "How did geography and resources support American isolationism in the 19th century?",
-        options: ["Neighbouring states posed a major and constant military threat requiring vigilance", "America depended heavily on imported raw materials throughout this period", "The Pacific and Atlantic oceans acted as natural barriers, and vast continental resources meant industrialisation did not require imports", "The US had no natural barriers and relied entirely on naval power for protection"],
-        answer: "The Pacific and Atlantic oceans acted as natural barriers, and vast continental resources meant industrialisation did not require imports",
-        feedback: "The Pacific and Atlantic oceans acted as immense natural barriers, and none of America's bordering states posed a major threat. Vast resources across the American continent meant that when industrialisation began, America had sufficient resources not to need imports."
-    },
-    {
-        topic: "US Foreign Policy",
-        question: "What did expansionists broadly believe the US should gain by taking overseas territories?",
-        options: ["Cultural exchange programmes with no material benefit expected", "Purely defensive military buffer zones along key trade routes", "Religious converts and permanent missionary outposts", "Power, markets and prestige"],
-        answer: "Power, markets and prestige",
-        feedback: "Expansionists believed the US should take overseas territories for power, markets and prestige, standing in direct opposition to the isolationist tradition rooted in Washington's Farewell Address and America's unique geography."
+        topic: "Wilson and Foreign Policy",
+        question: "What was Healey's White Paper 1967 on defence?",
+        options: ["It committed Britain to strengthening its NATO forces in Europe as its primary military role", "It announced a massive increase in defence spending to reassert British global power", "It announced Britain would develop its own nuclear deterrent independent of the US", "It announced withdrawal from Malaysia, Singapore and the Persian Gulf - Britain would cease to play a worldwide military role"],
+        answer: "It announced withdrawal from Malaysia, Singapore and the Persian Gulf - Britain would cease to play a worldwide military role",
+        feedback: "Healey's White Paper 1967 announced British troops would be pulled out of Malaysia, Singapore and the Persian Gulf within 10 years - Britain would cease to play a worldwide military role. This marked the end of Britain's pretensions as a global power."
     }
 ]
 //navigator.serviceWorker.register('./sw.js');
 
 
 onStart();
-displayQ("US");
+displayQ("britain");
 document.getElementById("centre").style.display = "block";
 
 
@@ -519,6 +449,7 @@ document.getElementById("op2").addEventListener("click", () => selectAnswer(1));
 document.getElementById("op3").addEventListener("click", () => selectAnswer(2));
 document.getElementById("op4").addEventListener("click", () => selectAnswer(3));
 
+/*
 const testInfoMD = `
 ###  Foreign Policy Flashcards
 
@@ -548,7 +479,9 @@ const techniquesc = `
 <img width="559" height="377" alt="image" src="../testRevisionPage/USAtech.png">
 `
 
+
 const techsc = marked.parse(techniquesc);
 const technique = document.getElementById("technique");
 technique.innerHTML = techsc;
 technique.style.display = "block";
+*/
